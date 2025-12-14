@@ -1,230 +1,224 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-
-<link rel="preload" href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,200..800;1,6..72,200..800&family=Red+Hat+Display:ital,wght@0,300..900;1,300..900&display=swap" as="style" onload="this.onload=null;this.rel='stylesheet'">
-<noscript>
-  <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,200..800;1,6..72,200..800&family=Red+Hat+Display:ital,wght@0,300..900;1,300..900&display=swap" rel="stylesheet">
-</noscript>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap" rel="stylesheet">
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="style.css">
-    <title>TaxPadi landing page - where tax is as good as holiday</title>
+    <title>Chivita Juices</title>
 </head>
 <body>
-    <div class="background"></div>
     <header id="site-header">
-        <div class="container flex">
-            <div class="logo"></div>
-            <nav></nav>
+        <div class="tag">
+            <div class="container">...Everyone has a Chivita</div>
+            </div>
+        <div class="container">
+            <div class="logo">
+                <img class="img" src="assets/chivita-logo-white.png" alt="chivita-logo-white">
+            </div>
+            <button class="hamburger">
+                <img class="img" src="assets/svgs/hamburger.svg" alt="">
+            </button>
+            <nav class="font">
+                <ul>
+                    <li class="font">OUR COMPANY</li>
+                    <li class="font">OUR STORY</li>
+                    <li class="font">PRODUCTS</li>
+                    <li class="font">RECIPES</li>
+                    <li class="font">CONTACT US</li>
+                </ul>
+            </nav>
         </div>
     </header>
     <main>
         <section id="section1" class="hero">
             <div class="container">
                 <div class="content">
-                    <header class="heading1">
-                        <h1>Nigeria’s Smartest Way to Manage, Track & Pay Taxes</h1>
-                        <p>Simplify your tax life with AI-powered calculations, real-time insights, and seamless payment tools—all in one place.</p>
-                    </header>
-                    <div class="cta">
-                        <button class="btn1"> Get Started </button>
-                        <button class="btn2"> Book A Demo </button>
+                    <div class="slider-container">
+                        <div class="slider">
+                            <div class="slides">
+                                <div class="slide slide1"> </div>
+                                <div class="slide" id="slide2"></div>
+                                <div class="slide" id="slide3"></div>
+                                <div class="slide" id="slide4"></div>
+                                <div class="slide slide1"> </div>
+                            </div>
+                        </div>
+                        <div class="pagination">
+                            <div class="slide-point slide-point-selected" id="slide-point-1"></div>
+                            <div class="slide-point" id="slide-point-2"></div>
+                            <div class="slide-point" id="slide-point-3"></div>
+                            <div class="slide-point" id="slide-point-4"></div>
+                            <div class="slide-point" id="slide-point-5"></div>
+                        </div>
                     </div>
                 </div>
             </div>
         </section>
         <section id="section2">
             <div class="container">
-                <div class="section-content">
-                    <div class="layout left">
-                        <header class="heading2">
-                            <h2>Without taxPadi</h2>
-                            <p>
-                                Doing Taxes Shouldn’t Be a Headache. For individuals, SMEs, and large businesses across Africa, tax filing is often: Time-consuming, Confusing, Filled with compliance risks, Hard to track and verify, TaxPadi makes all that disappear.
-                            </p>
-                        </header>
+                <div class="content">
+                    <div class="brand">
+                        <img src="assets/the-chivita-brand.png" alt="brand">
                     </div>
-                    <div class="right layout">
-                        <div class="image-content">
-                            <div class="image">
-                                <div class="comment" id="comment1">
-                                    <span class="error">without</span>
-                                    <span class="taxpadi">taxPadi</span>
-                                </div>
-                                <div class="idea">
-                                        <div class="pointer" id="p1">
-                                        <span class="pin">
-                                            <img src="assets/close.svg" alt="">
-                                        </span>
-                                        <span>Stressfull</span>
-                                    </div>
-                                    <div class="pointer" id="p2">
-                                        <span class="pin">
-                                            <img src="assets/close.svg" alt="">
-                                        </span>
-                                        <span>Confusing</span>
-                                    </div>
-                                    <div class="pointer" id="p3">
-                                        <span class="pin">
-                                            <img src="assets/close.svg" alt="">
-                                        </span>
-                                        <span>Time consuming</span>
-                                    </div>
-                                    <div class="pointer" id="p4">
-                                        <span class="pin">
-                                            <img src="assets/close.svg" alt="">
-                                        </span>
-                                        <span>Hard to track</span>
-                                    </div>
-                                    <div class="pointer" id="p5">
-                                        <span class="pin">
-                                            <img src="assets/close.svg" alt="">
-                                        </span>
-                                        <span>Filled with compliance risks</span>
-                                    </div>
-                                </div>
-                                <img class="person" src="assets/sad.png" alt="">
-                            </div>
-                        </div>
-                    </div>
+                    <p>
+                        Our brand makes every day a juicy delight. Check out our exciting range of products.<br> There’s a tempting option for everyone, with exciting flavours and family favourites too.
+                    </p>
                 </div>
             </div>
         </section>
-        <section id="section3" class="padded-section">
-            <div class="verified">
-                <img src="assets/verified.svg" alt="">
-            </div>
+        <section id="section3">
             <div class="container">
-                <div class="section-content" id="content3">
-                    <div class="image-content">
-                        <div class="image" id="image2">
-                            <div class="comment" id="comment1">
-                                <span class="success">with</span>
-                                <span class="taxpadi">taxPadi</span>
-                            </div>
-                            <div class="idea" id="idea2">
-                                <div class="pointer" id="c1">
-                                    <span class="pin2">
-                                        <img src="assets/check.svg" alt="">
-                                    </span>
-                                    <span>Identify taxable and non-taxable income</span>
-                                </div>
-                                <div class="pointer" id="c2">
-                                    <span class="pin2">
-                                        <img src="assets/check.svg" alt="">
-                                    </span>
-                                    <span>Calculate tax accurately</span>
-                                </div>
-                                <div class="pointer" id="c3">
-                                    <span class="pin2">
-                                        <img src="assets/check.svg" alt="">
-                                    </span>
-                                    <span>File with confidence</span>
-                                </div>
-                                <div class="pointer" id="c4">
-                                    <span class="pin2">
-                                        <img src="assets/check.svg" alt="">
-                                    </span>
-                                    <span>Pay direct through approved channels</span>
-                                </div>
-                                <div class="pointer" id="c5">
-                                    <span class="pin2">
-                                        <img src="assets/check.svg" alt="">
-                                    </span>
-                                    <span>Store receipts and track records</span>
-                                </div>
-                                <div class="pointer" id="c6">
-                                    <span class="pin2">
-                                        <img src="assets/check.svg" alt="">
-                                    </span>
-                                    <span>Stay updated with deadlines and tax laws</span>
-                                </div>
-                            </div>
-                            <img class="person" id="person2" src="assets/happy.png" alt="">
-                        </div>
-                    </div>
+                <div class="content">
                     <header class="heading2">
-                        <h2 class="light">With taxPadi</h2>
-                        <p class="light">Doing Taxes Shouldn’t Be a Headache. For individuals, SMEs, and large businesses across Africa, tax filing is often: Time-consuming, Confusing, Filled with compliance risks, Hard to track and verify, </p>
+                        <h2 class="font">OUR PRODUCTS</h2>
                     </header>
+                     <div class="slider2-container">
+                        <div class="slider-btns">
+                            <button class=" slide-btn btn-left">
+                                <img class="img" src="assets/svgs/left.svg" alt="">
+                            </button>
+                            <button class="slide-btn btn-right">
+                                <img class="img" src="assets/svgs/right.svg" alt="">
+                            </button>
+                        </div>
+                        <div class="slider2">
+                            <div class="product font" data-content="CHIVITA ACTIVE" id="product1">
+                                <img loading="eager" class="img"src="assets/chivita-active.png" alt="">
+                            </div>
+                            <div class="product font" data-content="CHIVITA EXOTIC" id="product2">
+                                <img loading="eager" class="img" src="assets/chivita-exotic.png" alt="">
+                            </div>
+                            <div class="product font" data-content="CHIVITA HAPPY HOUR" id="product3">
+                                <img loading="eager" class="img"src="assets/chivita-happy-hour.png" alt="">
+                            </div>
+                            <div class="product font" data-content="CHIVITA JUICES PET" id="product4">
+                                <img loading="eager" class="img" src="assets/chivita-pet-bottles.jpg" alt="">
+                            </div>
+                            <div class="product font" data-content="CHIVITA FRUIT JUICE" id="product5">
+                                <img loading="eager" class="img" src="assets/chivita-fruit-juice.png" alt="">
+                            </div>
+                            <div class="product font" data-content="CHIVITA ICE TEA" id="product6">
+                                <img loading="eager" class="img" src="assets/chivita-ice-tea.png" alt="">
+                            </div>
+                        </div>
+                     </div>
                 </div>
             </div>
         </section>
         <section id="section4">
             <div class="container">
-                <div id="vertical" class="section-content">
-                    <header class="heading2">
-                        <h2 class="centered">How it works</h2>
-                    </header>
-                    <div class="content">
-                        <div class="cards">
-                            <div class="card" data-count="1">
-                                <h3>Record</h3>
-                                <ul>
-                                    <li>Add your income and transactions manually, via upload, or through integrations (future).</li>
-                                </ul>
-                            </div>
-                            <div class="card" data-count="2">
-                                <h3>Auto-calculate</h3>
-                                <ul>
-                                    <li>Our AI engine automatically:</li>
-                                    <li>Separates taxable vs non-taxable items</li>
-                                    <li>Applies PIT, CIT, VAT, and deductions</li>
-                                    <li>Generates a full tax breakdown</li>
-                                </ul>
-                            </div>
-                            <div class="card" data-count="3">
-                                <h3>Pay and Store</h3>
-                                <ul>
-                                    <li>Make payments through approved gateways (e.g., Remita) and keep official receipts for audit and compliance.</li>
-                                </ul>
-                            </div>
+                <div class="content">
+                    <div class="left">
+                        <div class="family">
+                            <img class="img" src="assets/chivita-family-image.webp" alt="">
+                        </div>
+                    </div>
+                    <div class="right">
+                        <div class="value">
+                            <h3 class="heading3 font">THE CHIVITA TRADITION</h3>
+                            <p>Our purpose and values underline our ambition to create products that enable people to live happy, healthy, and fulfilled lives.</p>
+                        </div>
+                        <div class="value">
+                            <h3 class="heading3 font">NUTRITIOUS GOODNESS OF FRUIT</h3>
+                            <p>Welcome to a world of the purest of juices, the freshest of fruits, and the greatest of pleasures.</p>
                         </div>
                     </div>
                 </div>
             </div>
         </section>
         <section id="section5">
+            <div class="orange">
+                <img class="img" src="assets/svgs/orange.svg" alt="">
+            </div>
             <div class="container">
-                <header class="heading2">
-                    <h2 class="centered">Who is taxPadi for?</h2>
-                </header>
                 <div class="content">
-                    <ul class="users">
-                        <li>Individuals</li>
-                        <li>Salary earners</li>
-                        <li>Freelancers</li>
-                        <li>Side Hustlers</li>
-                        <li>SMEs</li>
-                        <li>Retail</li>
-                        <li>Service Providers</li>
-                        <li>Agencies</li>
-                        <li>Startups</li>
-                        <li>Large Enterprises</li>
-
-                    </ul>
+                    <heading class="heading2">
+                        <h2 class="font">
+                            Get the juice
+                        </h2>
+                    </heading>
+                    <div class="sub-socials">
+                        <div class="subscribe">
+                            <input name="email" id="input-email" type="text" placeholder="Please enter your email">
+                            <button class="btn1 font">Subscribe</button>
+                        </div>
+                        <div>
+                            <p class="follow">Follow us on social media</p>
+                            <div class="socials">
+                                <a class="social" id="facebook">
+                                    <img class="img" src="assets/svgs/facebook.svg" alt="">
+                                </a>
+                                <a class="social" id="instagram">
+                                    <img class="img" src="assets/svgs/instagram.svg" alt="">
+                                </a>
+                                <a class="social" id="youtube">
+                                    <img class="img" src="assets/svgs/youtube.svg" alt="">
+                                </a>
+                                <a class="social" id="whatsapp">
+                                    <img class="img" src="assets/svgs/whatsapp.svg" alt="">
+                                </a>
+                            </div>
+                        </div>
+                    </div>
                 </div>
             </div>
         </section>
-        <Section id="section6" class="padded-section">
-            <div class="container">
-                <header class="heading2">
-                    <h2 class="light">
-                        Ready to manage your tax payment without stress? 
-                    </h2>
-                </header>
-                 <button class="btn2">Get Started</button>
-            </div>
-        </Section>
     </main>
     <footer>
         <div class="container">
-            &copy; taxPadi 2025
+            <div class="content">
+                <div class="foot-items">
+                    <div class="logo-small">
+                        <img class="img" src="assets/chivita-logo-white.png" alt="">
+                    </div>
+                </div>
+                <div class="foot-items font">
+                    <h4 class="heading4">QUICK LINKS</h3>
+                    <ul>
+                        <li>FAQ</li>
+                        <li>Privacy Policy</li>
+                        <li>Cookies</li>
+                    </ul>
+                </div>
+                <div class="foot-items font">
+                    <h4 class="heading4">REACH US</h3>
+                    <ul>
+                        <li class="foot-li">
+                            <span class="icon">
+                                <img class="img" src="assets/svgs/address.svg" alt="">
+                            </span>
+                            <p>Chivita|Hollandia 14, Chivita Avenue, <br> Ajao Estate, Lagos, Nigeria.</p>
+                        </li>
+                        <li class="foot-li">
+                            <span class="icon">
+                                <img class="img" src="assets/svgs/phone.svg" alt="">
+                            </span>
+                            <p>+234 01 466 2300, +234 906 287 5224</p>
+                        </li>
+                        <li class="foot-li">
+                            <span class="icon">
+                                <img class="img" src="assets/svgs/email.svg" alt="">
+                            </span>
+                            <p>chicares@chilimited.com</p>
+                        </li>
+                    </ul>
+                </div>
+                <div class="foot-items font">
+                    <h4 class="heading4">OUR OTHER SITES</h3>
+                    <ul>
+                        <li>www.chivitahollandia.com</li>
+                        <li>www.hollandiadairyng.com</li>
+                    </ul>
+                </div>
+            </div>
         </div>
     </footer>
+    <div class="copyright">
+        © Copyright 2025. All Rights Reserved.
+    </div>
     <script src="script.js"></script>
 </body>
 </html>
